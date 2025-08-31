@@ -13,16 +13,15 @@ class CustomCard extends StatelessWidget {
       margin: const EdgeInsets.all(16),
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
       child: Padding(
-        // 👈 espaciado interno
         padding: const EdgeInsets.all(16.0),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
             if (imagePath != null)
               Image.asset(
-                imagePath!, // 👈 usa el path dinámico en lugar de "Java.png"
+                imagePath!, // Path dinámico
                 fit: BoxFit.cover,
-                height: 150, // 👈 controla tamaño
+                height: 150,
               ),
             if (imagePath != null) const SizedBox(height: 10),
             Text(
